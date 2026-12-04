@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat's Quest</title>
+  <meta name="description" content="A retro text-parser adventure game, written entirely by Claude.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://corey.sciu.to/cats-quest/">
+  <meta property="og:title" content="Cat&#x27;s Quest">
+  <meta property="og:description" content="A retro text-parser adventure game, written entirely by Claude.">
+  <meta property="og:image" content="https://corey.sciu.to/cats-quest/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+  <h1 class="sr-only">Cat's Quest</h1>
+  <canvas id="game" tabindex="0" aria-label="Cat's Quest game screen. Arrow keys move; type commands."></canvas>
+  <div id="hints">
+    <b>MOVE:</b> <span>ARROW KEYS</span> &middot;
+    <b>INVENTORY:</b> <span>TAB</span> &middot;
+    <b>HELP:</b> <span>TYPE "HELP"</span> &middot;
+    <b>ABOUT:</b> <span>TYPE "ABOUT"</span> &middot;
+    <span>QUESTIONS: corey.sciuto+cats@gmail.com</span>
+    &middot; <a href="https://github.com/csciuto/cats-quest/blob/main/ARCHITECTURE.md" style="color:#9a9a9a;text-decoration:none"><b>HOW IT'S BUILT</b></a>
+    &middot; <a href="https://corey.sciu.to/projects/" style="color:#9a9a9a;text-decoration:none"><b>MORE PROJECTS</b></a>
+    &middot; <span class="version" title="Version">dev</span>
+  </div>
+  </main>
+  <div id="_tov" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9999;align-items:flex-start;justify-content:center;overflow:auto;padding:20px">
+    <div id="_tov_inner" style="max-width:700px;width:100%">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <span style="color:#55FFFF;font-family:monospace;font-size:15px;font-weight:bold">CAT'S QUEST v1.1 — TEST SUITE | github.com/csciuto/cats-quest/issues</span>
+        <button onclick="document.getElementById('_tov').style.display='none';document.getElementById('game').focus()" style="background:#333;color:#ccc;border:1px solid #555;padding:4px 12px;cursor:pointer;font-family:monospace;font-size:12px">✕ CLOSE</button>
+      </div>
+      <div id="_tov_body"></div>
+    </div>
+  </div>
+
+  <!-- dependency order matters -->
+  <script src="js/constants.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/font.js"></script>
+  <script src="js/collisions.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/rooms.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/render/rooms.js"></script>
+  <script src="js/render/cat.js"></script>
+  <script src="js/render/dog.js"></script>
+  <script src="js/render/ui.js"></script>
+  <script src="js/render/debug.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
