@@ -44,6 +44,7 @@ document.addEventListener("keydown",e=>{
   }
 });
 document.addEventListener("keyup",e=>{KD[e.key]=false;});
+document.addEventListener("keydown",e=>{if(e.key==="F1"){e.preventDefault();runTests();}},true);
 C.addEventListener("click",e=>{
   if(!_urlHitBox)return;
   const r=C.getBoundingClientRect();
